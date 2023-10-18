@@ -1,0 +1,25 @@
+body{
+    background-color: #f1f1f1!important;
+}
+
+.form-holder{
+    margin-top: 20%;
+    margin-bottom: 20%;
+}
+
+.form-group{
+    margin-bottom: 15px;
+}
+
+.auth-navigation{
+    margin: 20px;
+}
+
+.auth-links{
+    text-decoration: none;
+    font-family: ui-serif;
+}
+
+.auth-links:hover{
+    text-decoration: underline;
+}
